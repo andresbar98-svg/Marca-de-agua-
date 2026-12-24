@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi marca de agua</title>
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADXElEQVR4nO3cQU4bQRBA0SHKKbKBG8JRcsRs4BxZIKEIY5v4J55q/N7Sq6H4LvdgMXf3j88bXOrb3hfA2gREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEi+730B5/36+WPvS9jTw9PL3pdwyt394/Pe1/CxG+/m0MySJgYknROmZTTuDKSe06bNZ1ZA06Yz06gpDQpo1FyGmzOrKQHNmcgqhkxsxCH67CymnRyvZv5kpv8daPcB7ev1xx+ybD60/wY6Np0bT+fQzEFNOQOxqKEBWT+HZs5k54Amf7qvYt8ZTtxAM99qEwyczMSAWIiASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERDL9QeMnHD5ccuAjBL+8JQM69lzS19dldE3rBXT2qba/fv4429DAxwsv2v1iZ6BP/uIH9vFVrRTQX2WhoetYJqALgtDQFSwTEDOtEdDFu8QS+t/WCIix1ruN/ycWvWceyAYiERCJgEjWOAM9PL1cdj917KxznbuzWzhp2UAkywR0wbv5FhbA7pYJaPvLINRzHSsFtH06C/VczWIBbZ+IQz3XNDGgs7dID08vH1Zy7PUvY+BXe3f3j8/7XsGHQ/naHVxs4KwmbqBt5FttdzNnMjQg3plZzzbhI2w7OR2fZdvs+Uz/KuPG/1Pn9OKZMJYRG2gbvKInmxDQlDPQhFmsZcjEpgS0jZnIEubMalBA26S5TDZqSlPOQH9yHjpmVDqvJgb0SkbvDKxnmxzQmxsvaWY3bxYIiMlmHaJZjoBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJLf3FGl6WWL3MIAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADXElEQVR4nO3cQU4bQRBA0SHKKbKBG8JRcsRs4BxZIKEIY5v4J55q/N7Sq6H4LvdgMXf3j88bXOrb3hfA2gREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEi+730B5/36+WPvS9jTw9PL3pdwyt394/Pe1/CxG+/m0MySJgYknROmZTTuDKSe06bNZ1ZA06Yz06gpDQpo1FyGmzOrKQHNmcgqhkxsxCH67CymnRyvZv5kpv8daPcB7ev1xx+ybD60/wY6Np0bT+fQzEFNOQOxqKEBWT+HZs5k54Amf7qvYt8ZTtxAM99qEwyczMSAWIiASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERDL9QeMnHD5ccuAjBL+8JQM69lzS19dldE3rBXT2qba/fv4429DAxwsv2v1iZ6BP/uIH9vFVrRTQX2WhoetYJqALgtDQFSwTEDOtEdDFu8QS+t/WCIix1ruN/ycWvWceyAYiERCJgEjWOAM9PL1cdj917KxznbuzWzhp2UAkywR0wbv5FhbA7pYJaPvLINRzHSsFtH06C/VczWIBbZ+IQz3XNDGgs7dID08vH1Zy7PUvY+BXe3f3j8/7XsGHQ/naHVxs4KwmbqBt5FttdzNnMjQg3plZzzbhI2w7OR2fZdvs+Uz/KuPG/1Pn9OKZMJYRG2gbvKInmxDQlDPQhFmsZcjEpgS0jZnIEubMalBA26S5TDZqSlPOQH9yHjpmVDqvJgb0SkbvDKxnmxzQmxsvaWY3bxYIiMlmHaJZjoBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJLf3FGl6WWL3MIAAAAASUVORK5CYII=">
+<meta name="claude:search" content="Editor para poner marca de agua a fotos, al estilo de la cámara de un celular. Se elige una foto, se editan textos, fecha, imagen de perfil, posición, tamaño y color, y se guarda como JPG.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#f2f2f4;--card:#fff;--fg:#17171a;--mut:#6b6b73;--in:#ececef;--ac:#1f6fe5;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--card:#242424;--fg:#f4f4f4;--mut:#98989f;--in:#171717;--ac:#2d7ff9}}
+:root[data-theme=dark]{--bg:#000;--card:#242424;--fg:#f4f4f4;--mut:#98989f;--in:#171717;--ac:#2d7ff9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:12px}
+.top{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);padding:8px 0;z-index:2}
+canvas{display:block;max-width:100%;max-height:42vh;margin:auto;border-radius:14px}
+section{background:var(--card);border-radius:22px;padding:6px 18px;margin:12px 0}
+label,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0}
+input,select,button{font:inherit;color:inherit}
+input[type=text],input[type=datetime-local],select{background:var(--in);border:0;border-radius:10px;padding:9px;width:60%;min-width:0}
+input[type=range]{width:60%;accent-color:var(--ac)}
+input[type=checkbox]{width:24px;height:24px;accent-color:var(--ac)}
+input[type=color]{width:52px;height:36px;border:0;background:none}
+button,.btn{background:var(--in);border:0;border-radius:12px;padding:12px;cursor:pointer;justify-content:center;flex:1;text-align:center}
+.on,.main{background:var(--ac);color:#fff}
+.row{gap:8px}
+.btn input{display:none}
+:focus-visible,.btn:focus-within{outline:2px solid var(--ac);outline-offset:2px}
+p{color:var(--mut);font-size:14px;text-align:center;margin:6px}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+<canvas id="c" aria-label="Vista previa"></canvas>
+<div class="row">
+<label class="btn">Elegir foto<input id="foto" type="file" accept="image/*"></label>
+<button id="save" class="main">Guardar foto</button>
+</div>
+<p id="msg" role="status">Elige una foto para empezar.</p>
+</div>
+<section>
+<div class="row">Estilo</div>
+<div class="row" id="lay"><button data-v="stack">En columna</button><button data-v="row">En fila</button></div>
+<div class="row">Posición</div>
+<div class="row" id="pos"><button data-v="top">Arriba</button><button data-v="mid">Centro</button><button data-v="bot">Abajo</button></div>
+<div class="row">Imagen</div>
+<div class="row" id="av"><button data-v="none">Ninguna</button><button data-v="def">Silueta</button><label class="btn">Mi foto<input id="perfil" type="file" accept="image/*"></label></div>
+<label>Tamaño<input id="size" type="range" min="50" max="220"></label>
+</section>
+<section>
+<label>Modelo<input id="modelOn" type="checkbox"></label>
+<label>Nombre<input id="model" type="text"></label>
+<label>Etiqueta<input id="badge" type="text"></label>
+<label>Texto personalizado<input id="text" type="text"></label>
+<label>Fecha<input id="dateOn" type="checkbox"></label>
+<label>Fecha y hora<input id="date" type="datetime-local"></label>
+</section>
+<section>
+<label>Color<input id="color" type="color"></label>
+<label>Letra<select id="font"><option value="Figtree,system-ui,sans-serif">Cámara</option><option value="system-ui,sans-serif">Moderna</option><option value="Georgia,serif">Clásica</option><option value="cursive">Manuscrita</option><option value="monospace">Máquina</option></select></label>
+<label>Opacidad<input id="alpha" type="range" min="20" max="100"></label>
+<label>Margen lateral<input id="mx" type="range" min="0" max="150"></label>
+<label>Margen vertical<input id="my" type="range" min="0" max="200"></label>
+<label>Sombra de fondo<input id="shade" type="range" min="0" max="80"></label>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id), c=$('c'), x=c.getContext('2d'), KEY='marca-v1';
+const s={lay:'stack',pos:'bot',av:'def',size:100,modelOn:true,model:'REDMI Note 13',badge:'Pro 5G',text:'✨ K & M ✨',dateOn:true,color:'#ffffff',font:'Figtree,system-ui,sans-serif',alpha:100,mx:44,my:40,shade:25,avData:''};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o){if(!o.lay)delete o.font;Object.assign(s,o)}}catch(e){}
+let photo=null, avatar=null, downloads=null;
+const now=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,16);
+const fields=['size','modelOn','model','badge','text','dateOn','color','font','alpha','mx','my','shade'];
+fields.forEach(k=>{const e=$(k),p=e.type==='checkbox'?'checked':'value';e[p]=s[k];e.oninput=()=>{s[k]=e[p];update()}});
+$('date').value=now(new Date());$('date').oninput=draw;
+function update(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}draw()}
+function mark(){for(const g of ['lay','pos','av'])$(g).querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===s[g]))}
+for(const g of ['lay','pos','av'])$(g).querySelectorAll('button').forEach(b=>b.onclick=()=>{s[g]=b.dataset.v;mark();update()});
+function load(src){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src})}
+async function readPhoto(file){const u=URL.createObjectURL(file);try{return await load(u)}finally{URL.revokeObjectURL(u)}}
+const bad=()=>$('msg').textContent='No se pudo abrir esa imagen. Prueba con una JPG o PNG.';
+$('foto').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{photo=await readPhoto(f);$('date').value=now(new Date(f.lastModified));$('msg').textContent='Revisa la fecha y ajusta lo que quieras.';draw()}catch(_){bad()}};
+$('perfil').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const i=await readPhoto(f),t=document.createElement('canvas'),m=Math.min(i.width,i.height);t.width=t.height=300;t.getContext('2d').drawImage(i,(i.width-m)/2,(i.height-m)/2,m,m,0,0,300,300);s.avData=t.toDataURL('image/jpeg',.9);avatar=await load(s.avData);s.av='own';mark();update()}catch(_){bad()}};
+function draw(){
+ const k=photo?Math.min(1,4096/Math.max(photo.width,photo.height)):1;
+ const W=c.width=photo?Math.round(photo.width*k):1200,H=c.height=photo?Math.round(photo.height*k):1200;
+ if(photo)x.drawImage(photo,0,0,W,H);else{const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#5b8db5');g.addColorStop(.65,'#173048');g.addColorStop(.75,'#b86a35');g.addColorStop(1,'#6b4128');x.fillStyle=g;x.fillRect(0,0,W,H)}
+ const u=Math.min(W,H)/1000, z=u*s.size/100, h=80*z, L=s.mx*u;
+ if(s.lay==='stack'){stack(W,H,u,z,L);return}
+ const cy=s.pos==='top'?s.my*u+h/2:s.pos==='mid'?H/2:H-s.my*u-h/2;
+ if(+s.shade){const a=cy-h*1.6,g=x.createLinearGradient(0,a,0,a+h*3.2);g.addColorStop(0,'#0000');g.addColorStop(.5,`rgba(0,0,0,${s.shade/100})`);g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,a,W,h*3.2)}
+ x.save();x.globalAlpha=s.alpha/100;x.textBaseline='middle';
+ let tx=L;
+ if(s.av!=='none'){
+  x.save();x.beginPath();x.arc(L+h/2,cy,h/2,0,7);x.clip();
+  if(s.av==='own'&&avatar)x.drawImage(avatar,L,cy-h/2,h,h);
+  else{x.fillStyle='#ddd';x.fillRect(L,cy-h/2,h,h);x.fillStyle='#fff';x.beginPath();x.arc(L+h/2,cy-h*.12,h*.18,0,7);x.fill();x.beginPath();x.arc(L+h/2,cy+h*.45,h*.33,0,7);x.fill()}
+  x.restore();tx+=h+18*z;
+ }
+ const font=(w,n)=>x.font=`${w} ${n*z}px ${s.font}`;
+ const two=s.modelOn&&s.text;
+ x.fillStyle=x.strokeStyle=s.color;x.shadowColor='#0008';x.shadowBlur=6*z;
+ const d=$('date').value, ds=s.dateOn&&d?d.replace(/-/g,'.').replace('T',' '):'';
+ font(400,26);const dw=ds?x.measureText(ds).width:0;
+ const room=Math.max(50,W-tx-L-dw-20*z);
+ if(s.modelOn){
+  const y=two?cy-18*z:cy;font(700,28);
+  const bw0=s.badge?(()=>{font(400,19);const w=x.measureText(s.badge).width+12*z;font(700,28);return w})():0;
+  const mw=Math.min(x.measureText(s.model).width,room-bw0-8*z);
+  x.fillText(s.model,tx,y,mw);
+  if(s.badge){const bx=tx+mw+8*z;font(400,19);x.lineWidth=1.5*z;x.beginPath();x.rect(bx,y-13*z,bw0,26*z);x.stroke();x.fillText(s.badge,bx+6*z,y)}
+ }
+ if(s.text){font(400,26);x.fillText(s.text,tx,two?cy+22*z:cy,room)}
+ if(ds){font(400,26);x.textAlign='right';x.fillText(ds,W-L,cy+(two?4*z:0))}
+ x.restore();
+}
+function avatarAt(L,y,h){
+ x.save();x.beginPath();x.arc(L+h/2,y+h/2,h/2,0,7);x.clip();
+ if(s.av==='own'&&avatar)x.drawImage(avatar,L,y,h,h);
+ else{x.fillStyle='#ddd';x.fillRect(L,y,h,h);x.fillStyle='#fff';x.beginPath();x.arc(L+h/2,y+h*.38,h*.18,0,7);x.fill();x.beginPath();x.arc(L+h/2,y+h*.95,h*.33,0,7);x.fill()}
+ x.restore();
+}
+function stack(W,H,u,z,L){
+ const d=$('date').value, rows=[];
+ if(s.modelOn&&s.model)rows.push({t:s.model,w:700,n:31,h:46,badge:s.badge});
+ if(s.text)rows.push({t:s.text,w:400,n:28,h:38});
+ if(s.dateOn&&d)rows.push({t:d.replace(/-/g,'.').replace('T',' '),w:400,n:29,h:38});
+ const av=s.av==='none'?0:86, total=(av+(av?14:0)+rows.reduce((a,r)=>a+r.h,0))*z;
+ let y=s.pos==='top'?s.my*u:s.pos==='mid'?(H-total)/2:H-Math.max(0,s.my-10)*u-total;
+ if(+s.shade){const a=y-80*z,b=total+160*z,g=x.createLinearGradient(0,a,0,a+b);g.addColorStop(0,'#0000');g.addColorStop(.5,`rgba(0,0,0,${s.shade/100})`);g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,a,W,b)}
+ x.save();x.globalAlpha=s.alpha/100;x.textBaseline='middle';x.shadowColor='#0008';x.shadowBlur=6*z;
+ if(av){avatarAt(L,y,av*z);y+=(av+14)*z}
+ for(const r of rows){
+  const cy=y+r.h*z/2;x.fillStyle=x.strokeStyle=s.color;
+  let bw=0;if(r.badge){x.font=`400 ${22*z}px ${s.font}`;bw=x.measureText(r.badge).width+14*z}
+  x.font=`${r.w} ${r.n*z}px ${s.font}`;
+  const max=Math.max(50,W-2*L-(bw?bw+9*z:0)), tw=Math.min(x.measureText(r.t).width,max);
+  x.fillText(r.t,L,cy,max);
+  if(bw){const bx=L+tw+9*z;x.lineWidth=1.5*z;x.beginPath();if(x.roundRect)x.roundRect(bx,cy-14*z,bw,28*z,7*z);else x.rect(bx,cy-14*z,bw,28*z);x.stroke();x.font=`400 ${22*z}px ${s.font}`;x.fillText(r.badge,bx+7*z,cy+z)}
+  y+=r.h*z;
+ }
+ x.restore();
+}
+if(document.fonts)Promise.all([document.fonts.load('400 30px Figtree'),document.fonts.load('700 30px Figtree')]).then(draw,()=>{});
+$('save').onclick=()=>{
+ if(!photo){$('msg').textContent='Primero elige una foto.';return}
+ c.toBlob(async b=>{
+  const name='foto-marca-'+Date.now()+'.jpg';
+  try{
+   if(downloads)await downloads.save({filename:name,data:b});
+   else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click()}
+   $('msg').textContent='Foto lista.';
+  }catch(e){$('msg').textContent='No se guardó. Toca «Guardar foto» otra vez y acepta la descarga.'}
+ },'image/jpeg',.95);
+};
+if(window.claude&&window.claude.use)window.claude.use('downloads').then(d=>downloads=d);
+mark();draw();
+if(s.avData)load(s.avData).then(i=>{avatar=i;draw()});
+</script>
+</body>
+</html>
